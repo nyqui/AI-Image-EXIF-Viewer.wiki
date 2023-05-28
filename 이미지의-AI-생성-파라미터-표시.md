@@ -1,4 +1,4 @@
-[지원하는 사이트](https://github.com/nyqui/AI-Image-EXIF-Viewer/wiki#%EC%A7%80%EC%9B%90%ED%95%98%EB%8A%94-%EC%82%AC%EC%9D%B4%ED%8A%B8)에서 이미지를 클릭했을 시, 스크립트가 작동해 이미지의 메타데이터를 읽습니다.
+[[지원하는 사이트|Home#%EC%A7%80%EC%9B%90%ED%95%98%EB%8A%94-%EC%82%AC%EC%9D%B4%ED%8A%B8]]에서 이미지를 클릭했을 시, 스크립트가 작동해 이미지의 메타데이터를 읽습니다.
 
 ***
 
