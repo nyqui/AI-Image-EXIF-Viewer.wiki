@@ -5,11 +5,11 @@
 ## 지원하는 사이트
 하기한 사이트 혹은 채널이 아닌 곳에서는 스크립트가 동작하지 않습니다.
  - 아카라이브
-   - [AI 그림 채널](https://arca.live/b/aiart)
-   - [AI그림 학습 채널](https://arca.live/b/hypernetworks)
-   - [AI 반실사 그림 채널](https://arca.live/b/aiartreal)
-   - [Ai 실사 채널](https://arca.live/b/aireal)
-   - [AI 채팅 채널](https://arca.live/b/characterai)
+   - [(외부)AI 그림 채널](https://arca.live/b/aiart)
+   - [(외부)AI그림 학습 채널](https://arca.live/b/hypernetworks)
+   - [(외부)AI 반실사 그림 채널](https://arca.live/b/aiartreal)
+   - [(외부)Ai 실사 채널](https://arca.live/b/aireal)
+   - [(외부)AI 채팅 채널](https://arca.live/b/characterai)
  - 픽시브
  
 
