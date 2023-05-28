@@ -20,6 +20,8 @@ wiki_0_exifresult
 * [multidiffusion-upscaler-for-automatic1111](https://github.com/pkuliyi2015/multidiffusion-upscaler-for-automatic1111)
 * [adetailer](https://github.com/Bing-su/adetailer)
 
+이들의 사용값이나 기타 확장기능의 정보는 `Raw metadata`에서 직접 참고해야 합니다.
+
 ***
 
 ### 메타데이터에서 파라미터가 없다면?
