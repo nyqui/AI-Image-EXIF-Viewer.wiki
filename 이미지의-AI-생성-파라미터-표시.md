@@ -3,7 +3,7 @@
 ***
 
 ### 메타데이터에서 AI 생성 파라미터를 확인했을 시
-wiki_0_exifresult
+![wiki_0_exifresult](https://github.com/nyqui/AI-Image-EXIF-Viewer/assets/67160376/14cf1bdf-e12e-4e8c-a789-e1560d674a57)
 
 요약 팝업에서는 프롬프트, 네거티브 프롬프트, 샘플러, 사용 모델 등의 주요 파라미터를 요약하여 보여줍니다.
 
